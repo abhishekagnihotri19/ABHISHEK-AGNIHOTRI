@@ -1,109 +1,101 @@
 <h1 align="center">🚀 Abhishek Agnihotri</h1>
-<h3 align="center">AI Engineer | Data Scientist | Building Scalable AI Systems</h3>
+<h3 align="center">AI Engineer | RAG Specialist | Building AI Solutions for Businesses</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Engineer-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data-Science-green?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLM-RAG-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Available%20for-Freelance-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI-Solutions-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-Expert-orange?style=for-the-badge"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhishekagnihotri19/">
-    <img src="https://img.shields.io/badge/LinkedIn-Abhishek-blue?style=flat&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin"/>
   </a>
   <a href="mailto:agnihotriabhi19@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail"/>
+    <img src="https://img.shields.io/badge/Email-Hire%20Me-red?logo=gmail"/>
   </a>
 </p>
 
 ---
 
-## 🧠 About Me
+## 💼 What I Can Do For You
 
-💡 AI Engineer with strong expertise in **Generative AI, RAG Systems, and Data Science**  
-🏦 Currently working with **State Bank of India**  
-🚀 Building real-world AI products that solve **business problems at scale**  
+I help businesses build **AI-powered systems that save time, reduce cost, and improve decision-making.**
+
+### 🔥 My Services
+- 🤖 AI Chatbots (Customer Support, Sales Assistants)
+- 📄 Document AI (Chat with PDFs, SOPs, Policies)
+- 🛍️ AI Recommendation Systems (E-commerce, Products)
+- ⚡ Automation using LLMs (Business workflows)
+- 📊 Data Science & Predictive Models
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Work (Proven Solutions)
 
 ---
 
 ### 🔹 AI Customer Support System (RAG)
-📅 Jun 2025 – Present  
+📅 Jun 2025 – July 2025  
 🔗 https://github.com/abhishekagnihotri19/customer_support_system  
 
-💡 **Overview**  
-An intelligent AI assistant that recommends the best Bluetooth headsets using **Retrieval-Augmented Generation (RAG)** on real product datasets.
+💡 **Business Problem**  
+Customers struggle to find the right product quickly → leads to lost sales.
 
-⚙️ **Tech Stack**  
-LangChain • FAISS / AstraDB / Chroma • Google Embeddings • FastAPI • Jinja2  
+✅ **Solution Delivered**  
+Built an AI assistant that recommends products using natural language queries.
 
-🔥 **Key Highlights**
-- Built a **context-aware recommendation engine** using LLM + vector search  
-- Integrated **semantic retrieval + generative AI**  
-- Designed **real-time conversational interface**  
+⚙️ **Tech Used**  
+LangChain • Vector DB • FastAPI • LLMs  
 
-🚀 **Core Features**
-- Upload CSV → automatic embeddings & indexing  
-- Chat-based product queries  
-- Accurate, context-driven recommendations  
+🎯 **Business Impact**
+- Faster customer decision-making  
+- Reduced support workload  
+- Improved user experience  
 
-💬 **Example**
-> *"Best Bluetooth headset under ₹2000?"*  
-→ *Recommends product with specs like battery, noise cancellation*
+💬 Example:  
+*"Best Bluetooth headset under ₹2000?"* → AI gives optimized recommendation
 
 ---
 
-### 🔹 Enterprise Document Chat (RAG for BFSI)
+### 🔹 Enterprise Document Chat (For Banking / Enterprises)
 📅 Aug 2025 – Dec 2025  
-🏢 Associated with State Bank of India  
+🏢 State Bank of India  
 🔗 https://github.com/abhishekagnihotri19/Enterprise-Doc-Chat  
 
-💡 **Overview**  
-AI-powered system enabling users to query **PDFs, SOPs, and policies** using natural language instead of manual search.
+💡 **Business Problem**  
+Employees waste hours searching through PDFs and policies.
 
-⚙️ **Tech Stack**  
-LangChain • LLMs • Vector DB • AWS • Python  
+✅ **Solution Delivered**  
+AI system to query documents using chat (RAG-based).
 
-🔥 **Key Highlights**
-- Eliminates manual document scanning using **semantic AI search**  
-- Designed for **enterprise workflows & compliance use cases**  
-- Provides **accurate, context-aware answers**  
+⚙️ **Tech Used**  
+LangChain • AWS • Vector DB • Python  
 
-🚀 **Core Features**
-- Multi-format upload (PDF, DOCX, PPT)  
-- Chat-style interaction  
-- Semantic search (beyond keywords)  
-- Cloud-ready deployment  
-
-🎯 **Impact**
-- Saves significant time in document-heavy environments  
-- Improves productivity in BFSI operations  
+🎯 **Business Impact**
+- Massive time savings  
+- Faster access to critical information  
+- Improved productivity  
 
 ---
 
-### 🔹 Multi-LLM Chatbot (OpenAI + Ollama)
+### 🔹 Multi-LLM Chatbot (Advanced AI Assistant)
 📅 Jan 2025 – Feb 2025  
 🔗 https://github.com/abhishekagnihotri19/LangChain  
 
-💡 **Overview**  
-A flexible chatbot system that dynamically switches between multiple LLMs for improved response quality.
+💡 **Business Problem**  
+Single-model chatbots give limited or biased responses.
 
-⚙️ **Tech Stack**  
-LangChain • OpenAI • Ollama • FastAPI • Streamlit  
+✅ **Solution Delivered**  
+Multi-LLM chatbot using OpenAI + Ollama for better outputs.
 
-🔥 **Key Highlights**
-- Multi-LLM architecture for **better response diversity**  
-- Dynamic routing between models  
-- Modular & scalable design  
+⚙️ **Tech Used**  
+LangChain • FastAPI • Streamlit  
 
-🚀 **Core Features**
-- Supports multiple LLM providers  
-- FastAPI backend + Streamlit UI  
-- Configurable environment (.env)  
-- Real-time conversational AI  
+🎯 **Business Impact**
+- Improved response quality  
+- Flexible AI system  
+- Better user engagement  
 
 ---
 
@@ -117,7 +109,6 @@ LangChain • OpenAI • Ollama • FastAPI • Streamlit
   <img src="https://img.shields.io/badge/LangChain-Expert-blue"/>
   <img src="https://img.shields.io/badge/RAG-Systems-green"/>
   <img src="https://img.shields.io/badge/LLMs-Advanced-orange"/>
-  <img src="https://img.shields.io/badge/Data%20Science-Professional-purple"/>
 </p>
 
 ---
@@ -125,14 +116,21 @@ LangChain • OpenAI • Ollama • FastAPI • Streamlit
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishekagnihotri19&show_icons=true&theme=default"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekagnihotri19&layout=compact"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishekagnihotri19&show_icons=true"/>
 </p>
 
 ---
 
-## 📫 Contact Me
+## 💰 Why Hire Me?
+
+✔️ I build **real-world AI systems (not just demos)**  
+✔️ Strong expertise in **RAG + LLM architecture**  
+✔️ Focus on **business impact, not just code**  
+✔️ End-to-end delivery (Idea → Deployment)  
+
+---
+
+## 📫 Let’s Work Together
 
 📧 Email: agnihotriabhi19@gmail.com  
 📞 Phone: +91 7828101007  
@@ -140,13 +138,4 @@ LangChain • OpenAI • Ollama • FastAPI • Streamlit
 
 ---
 
-## 🌟 What I Bring
-
-✔️ Real-world AI system building (not just notebooks)  
-✔️ Strong understanding of **LLMs + RAG architecture**  
-✔️ Ability to convert business problems → AI solutions  
-✔️ Experience with **end-to-end deployment**  
-
----
-
-⭐ *“Building AI that delivers real business impact”*
+🔥 *Open to freelance projects, collaborations, and AI consulting*
